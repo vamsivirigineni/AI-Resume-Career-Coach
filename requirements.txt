@@ -1,7 +1,12 @@
+Flask
+python-dotenv
 langchain
-PyPDF2 
+langchain-community
+langchain-openai
+openai
+faiss-cpu
+pypdf
+PyPDF2
 pdfplumber
-langchain-groq
 sentence-transformers
-
-
+tiktoken
